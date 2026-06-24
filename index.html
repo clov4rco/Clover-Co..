@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clover & Co. Lawn Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-flower-banner"></div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-clover logo-clover"></i>
+            <div>
+                Clover & Co.
+                <span class="logo-subtext">LAWN CARE</span>
+            </div>
+        </div>
+        <nav>
+            <a href="#">HOME</a>
+            <a href="#services">SERVICES</a>
+            <a href="#social-connect">SOCIAL</a>
+            <a href="#booking">CONTACT</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1>FRESH CUTS, HAPPY LAWNS</h1>
+            <p>Your friendly local team for a neat, healthy, and inviting yard.</p>
+            <a href="#booking" class="cta-btn">BOOK NOW & SMILE</a>
+        </div>
+    </section>
+
+    <section class="services-section" id="services">
+        <h2 class="section-title">OUR SERVICES</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon-wrapper"><i class="fa-solid fa-tractor"></i></div>
+                <h3>Clean Mowing</h3>
+                <p>Regular or one-time; perfectly edged and cleared paths.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon-wrapper"><i class="fa-solid fa-faucet-drip"></i></div>
+                <h3>Watering</h3>
+                <p>Smart scheduling to keep your grass vibrant and lush.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon-wrapper"><i class="fa-solid fa-seedling"></i></div>
+                <h3>Gardening</h3>
+                <p>Tidying, planting, weeding, and seasonal clear-ups.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-section" id="social-connect">
+        <h2 class="section-title">FOLLOW OUR JOURNEY</h2>
+        <p class="social-subtitle">See our updates directly on our feeds:</p>
+        <div class="social-display-grid">
+            <div class="social-display-card">
+                <div class="social-icon-header insta-bg"><i class="fa-brands fa-instagram"></i></div>
+                <h3>Instagram</h3>
+                <a href="https://www.instagram.com/clov4r.co/" target="_blank" class="handle-link">@clov4r.co</a>
+                <p>Check out our neatest lawn lines and fresh yard transformations live on our grid!</p>
+                <a href="https://www.instagram.com/clov4r.co/" target="_blank" class="social-view-btn">View Feed</a>
+            </div>
+            <div class="social-display-card">
+                <div class="social-icon-header fb-bg"><i class="fa-brands fa-facebook-f"></i></div>
+                <h3>Facebook</h3>
+                <a href="https://www.facebook.com/profile.php?id=61591448120122" target="_blank" class="handle-link">Clover & Co. Lawn Care</a>
+                <p>Read client reviews, community updates, and chat directly with our crew!</p>
+                <a href="https://www.facebook.com/profile.php?id=61591448120122" target="_blank" class="social-view-btn">View Page</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+        <h2 class="section-title">BOOK YOUR SERVICE</h2>
+        <form class="booking-form" action="https://formspree.io/f/xbdvdpod" method="POST">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+1 (343) 333-2586">
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="name@example.com">
+            </div>
+            <div class="form-group">
+                <label for="service">Select Service</label>
+                <select id="service" name="service" required>
+                    <option value="" disabled selected>Choose a service...</option>
+                    <option value="Mowing">Clean Mowing (Starts at $25)</option>
+                    <option value="Watering">Watering & Irrigation</option>
+                    <option value="Gardening">Gardening & Clear-ups</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+                <label for="notes">Additional Details / Address</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Tell us your Kingston address or any special instructions..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn">SEND BOOKING REQUEST</button>
+        </form>
+    </section>
+
+    <footer>
+        <p class="footer-brand">Clover & Co. Lawn Care</p>
+        <p class="footer-location">Kingston, Ontario</p>
+        <div class="footer-contact-box">
+            <p><i class="fa-solid fa-phone"></i> Call or Text: <a href="tel:+13433332586" class="footer-link">+1 (343) 333-2586</a></p>
+            <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:clov4r.co@gmail.com" class="footer-link">clov4r.co@gmail.com</a></p>
+        </div>
+        <div class="footer-socials">
+            <a href="https://www.instagram.com/clov4r.co/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61591448120122" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Clover & Co. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

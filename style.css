@@ -1,0 +1,408 @@
+/* --- INITIAL COMPONENT VARIABLES --- */
+:root {
+    --cream-bg: #F4F6F0;          
+    --sage-banner: #7FA383;       
+    --text-olive: #3D533F;        
+    --white: #ffffff;
+    --border-soft: #D3DDD0;
+}
+
+/* --- THEME RESET --- */
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, asymmetric, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cream-bg);
+    color: var(--text-olive);
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* --- DECORATIVE LAYERS --- */
+.top-flower-banner {
+    width: 100%;
+    height: 110px;
+    background: linear-gradient(rgba(244, 246, 240, 0.85), rgba(244, 246, 240, 0.95)),
+                url('https://images.unsplash.com/photo-1508500386229-cd9642f3eac1?q=80&w=1200') no-repeat center center/cover;
+    border-bottom: 3px dashed var(--sage-banner);
+}
+
+/* --- NAVIGATION LAYOUT --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.logo {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--text-olive);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-clover {
+    color: var(--sage-banner);
+    font-size: 2.2rem;
+}
+
+.logo-subtext {
+    display: block;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-top: 2px;
+    opacity: 0.8;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-olive);
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--sage-banner);
+}
+
+/* --- HERO COVER --- */
+.hero {
+    background: linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.25)), 
+                url('https://images.unsplash.com/photo-1533460004989-cef01064af7e?q=80&w=1200') no-repeat center center/cover;
+    height: 380px;
+    margin: 0 4% 40px 4%;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.03);
+}
+
+.hero-overlay h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 3.4rem;
+    color: var(--text-olive);
+    margin-bottom: 12px;
+}
+
+.hero-overlay p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: var(--sage-banner);
+    color: var(--white);
+    padding: 15px 45px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    font-size: 1.15rem;
+    box-shadow: 0 6px 15px rgba(127, 163, 131, 0.3);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.cta-btn:hover {
+    background-color: var(--text-olive);
+    transform: scale(1.03);
+}
+
+/* --- SERVICES --- */
+.services-section {
+    padding: 60px 4%;
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 2.4rem;
+    margin-bottom: 50px;
+    letter-spacing: 0.5px;
+}
+
+.services-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.service-card {
+    flex: 1;
+    min-width: 260px;
+    max-width: 320px;
+    background: transparent;
+    text-align: center;
+}
+
+.service-icon-wrapper {
+    font-size: 3.2rem;
+    color: var(--sage-banner);
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 1rem;
+    color: #5A705C;
+    line-height: 1.5;
+}
+
+/* --- SOCIAL MEDIA SECTION --- */
+.social-section {
+    padding: 70px 4%;
+    background-color: #EBF0E6;
+    text-align: center;
+    border-top: 2px dashed var(--border-soft);
+    border-bottom: 2px dashed var(--border-soft);
+}
+
+.social-subtitle {
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.social-display-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.social-display-card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 380px;
+    background: var(--white);
+    padding: 35px 25px;
+    border-radius: 24px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.02);
+    border: 1px solid var(--border-soft);
+    text-align: center;
+}
+
+.social-icon-header {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+.social-icon-header.insta-bg { color: #E1306C; }
+.social-icon-header.fb-bg { color: #1877F2; }
+
+.social-display-card h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+}
+
+.handle-link {
+    color: var(--sage-banner);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.handle-link:hover {
+    text-decoration: underline;
+}
+
+.social-display-card p {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+    color: #647D66;
+}
+
+.social-view-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: var(--cream-bg);
+    color: var(--text-olive);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 30px;
+    border: 1px solid var(--border-soft);
+    transition: all 0.2s;
+}
+
+.social-view-btn:hover {
+    background-color: var(--sage-banner);
+    color: var(--white);
+}
+
+/* --- BOOKING FORM VERTICAL FIX --- */
+.booking-section {
+    padding: 80px 4%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.booking-form {
+    background: var(--white);
+    width: 100%;
+    max-width: 520px; 
+    padding: 45px 35px;
+    border-radius: 28px;
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 12px 35px rgba(61, 83, 63, 0.04);
+}
+
+.form-group {
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+    width: 100%;
+}
+
+.form-group label {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-olive);
+    margin-bottom: 8px; 
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100% !important; 
+    padding: 14px !important;
+    border: 2px solid #E2E8DE !important;
+    border-radius: 12px !important;
+    font-size: 1rem !important;
+    color: var(--text-olive) !important;
+    background-color: #FAFCFA !important;
+    outline: none;
+    box-shadow: none !important;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: var(--sage-banner) !important;
+    background-color: var(--white) !important;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: var(--sage-banner);
+    color: var(--white);
+    border: none;
+    padding: 16px;
+    border-radius: 50px;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 5px 15px rgba(127, 163, 131, 0.2);
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: var(--text-olive);
+}
+
+/* --- FOOTER LAYOUT --- */
+footer {
+    background-color: #E2E9DC;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer-brand {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.footer-location {
+    font-size: 0.9rem;
+    font-weight: 700;
+    opacity: 0.7;
+    margin-bottom: 25px;
+}
+
+.footer-contact-box p {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.footer-link {
+    color: var(--text-olive);
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-socials a {
+    color: var(--text-olive);
+    font-size: 1.6rem;
+}
+
+.copyright {
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
+
+/* --- RESPONSIVE ADJUSTMENTS --- */
+@media (max-width: 768px) {
+    .hero-overlay h1 {
+        font-size: 2.4rem;
+    }
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    nav {
+        justify-content: center;
+    }
+}
